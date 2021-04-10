@@ -51,4 +51,4 @@
 | collect |
 | entity_effect |
 | select_advancement_tab |
-| acknowledge_player_digging |
+| acknowledge_player_digging | bot.dig | easy |
