@@ -4,51 +4,51 @@
 | spawn_entity_painting | place a painting | easy |
 | named_entity_spawn | spawn another bot | easy |
 | [animation](https://wiki.vg/Protocol#Entity_Animation_.28clientbound.29) | take damage | easy |
-| statistics |
-| block_break_animation |
-| tile_entity_data |
-| block_action |
-| boss_bar |
-| tab_complete |
-| face_player |
-| nbt_query_response |
-| chat |
-| transaction |
-| close_window |
-| open_window |
-| craft_progress_bar |
-| set_cooldown |
-| named_sound_effect |
-| kick_disconnect |
-| explosion |
-| unload_chunk |
-| game_state_change |
-| open_horse_window |
-| world_particles |
-| map |
-| trade_list |
-| entity |
-| vehicle_move |
-| open_book |
-| open_sign_entity |
-| craft_recipe_response |
-| combat_event |
-| remove_entity_effect |
-| resource_pack_send |
-| respawn |
-| camera |
-| update_view_distance |
-| scoreboard_display_objective |
-| attach_entity |
-| scoreboard_objective |
-| set_passengers |
-| teams |
-| scoreboard_score |
-| title |
-| entity_sound_effect |
-| stop_sound |
-| playerlist_header |
-| collect |
-| entity_effect |
-| select_advancement_tab |
+| statistics | take damage | easy |
+| block_break_animation | spawn another bot and have them mine | medium |
+| tile_entity_data | place a bed | easy |
+| [block_action](https://wiki.vg/Protocol#Block_Action) | open a chest | medium |
+| boss_bar | spawn a wither | easy |
+| tab_complete | [bot.tabComplete](https://github.com/PrismarineJS/mineflayer/blob/master/docs/api.md#bottabcompletestr-cb-assumecommand-sendblockinsight) | easy |
+| [face_player](https://wiki.vg/Protocol#Face_Player) | run /tp with the facing option set to true | hard |
+| nbt_query_response | open a chest | medium |
+| chat | bot.chat | easy |
+| transaction | take something from a chest | medium |
+| close_window | close a chest | medium |
+| open_window | open a chest | easy |
+| craft_progress_bar | use a furnace | medium |
+| set_cooldown | throw an enderpearl | medium |
+| named_sound_effect | walk / run | easy |
+| kick_disconnect | kick bot | easy |
+| explosion | set off tnt | easy |
+| unload_chunk | walk out of a chunk's render distance | medium |
+| game_state_change | start raining | easy |
+| open_horse_window | open horse inventory | hard |
+| world_particles | make a nether portal | easy |
+| map | use a map | easy |
+| trade_list | use a villager | medium |
+| entity | spawn a player that doesnt move for a tick | easy |
+| vehicle_move | use a boat | hard |
+| open_book | open a signed book | easy |
+| open_sign_entity | place a sign | easy |
+| craft_recipe_response | according to [this](https://wiki.vg/Protocol#Craft_Recipe_Request), click in crafting book | hard |
+| [combat_event](https://wiki.vg/Protocol#Combat_Event) | not really possible anymore | impossible |
+| remove_entity_effect | give a potion for 1s and wait for it to expire | easy |
+| resource_pack_send | force server to send a texture pack | hard |
+| respawn | kill bot | easy |
+| camera | click an entity from spectator mode | hard |
+| [update_view_distance](https://wiki.vg/Protocol#Update_View_Distance) | not sent | impossible |
+| scoreboard_display_objective | make scoreboard show | medium |
+| attach_entity | leash a horse to another horse | hard |
+| scoreboard_objective | add another scoreboard objective | medium |
+| set_passengers | enter boat | hard |
+| teams | make a team | hard |
+| scoreboard_score | update scoreboard score | medium |
+| [title](https://wiki.vg/Protocol#Title) | make a message above hotbar or display in middle of screen | hard |
+| entity_sound_effect | take drowning damage | easy |
+| stop_sound | stop rain | easy |
+| playerlist_header | never sent by vanilla client | impossible |
+| collect | pickup an item or xp orb on ground (break chest with items in it, and let items fall) | medium |
+| entity_effect | drink a potion / set effect with command | easy |
+| select_advancement_tab | ? | hard |
 | acknowledge_player_digging | bot.dig | easy |
