@@ -1,9 +1,9 @@
 | Packet name | How to get | Difficulty |
 | --- | --- | --- |
-| spawn_entity_experience_orb |
-| spawn_entity_painting |
-| named_entity_spawn |
-| animation |
+| spawn_entity_experience_orb | kill an entity | easy |
+| spawn_entity_painting | place a painting | easy |
+| named_entity_spawn | spawn another bot | easy |
+| [animation](https://wiki.vg/Protocol#Entity_Animation_.28clientbound.29) | take damage | easy |
 | statistics |
 | block_break_animation |
 | tile_entity_data |
