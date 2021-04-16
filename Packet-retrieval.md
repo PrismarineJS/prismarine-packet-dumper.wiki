@@ -47,7 +47,7 @@
 | ⬜️ | [title](https://wiki.vg/Protocol#Title) | make a message above hotbar or display in middle of screen | hard |
 | ⬜️ | entity_sound_effect | take drowning damage | easy |
 | ⬜️ | stop_sound | stop rain | very easy |
-| ⬜️ | playerlist_header | never sent by vanilla client | impossible |
+| ⬜️ | playerlist_header | never sent by vanilla server | impossible |
 | ⬜️ | collect | pickup an item or xp orb on ground (break chest with items in it, and let items fall) | medium |
 | ⬜️ | entity_effect | drink a potion / set effect with command | very easy |
 | ⬜️ | select_advancement_tab | ? | hard |
