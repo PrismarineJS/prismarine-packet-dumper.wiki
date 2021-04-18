@@ -2,14 +2,14 @@
 | --- | --- | --- | --- |
 | ⬜️ | spawn_entity_experience_orb | kill an entity | easy |
 | ⬜️ | spawn_entity_painting | place a painting | easy |
-| ⬜️ | named_entity_spawn | have another bot tp into range of recording bot | very easy |
+| ☑️ | named_entity_spawn | have another bot tp into range of recording bot | very easy |
 | ⬜️ | [animation](https://wiki.vg/Protocol#Entity_Animation_.28clientbound.29) | take damage | easy |
 | ⬜️ | statistics | take damage | easy |
 | ⬜️ | block_break_animation | spawn another bot and have them mine | medium |
 | ⬜️ | tile_entity_data | place a bed | easy |
 | ⬜️ | [block_action](https://wiki.vg/Protocol#Block_Action) | open a chest | medium |
 | ⬜️ | boss_bar | spawn a wither | easy |
-| ⬜️ | tab_complete | [bot.tabComplete](https://github.com/PrismarineJS/mineflayer/blob/master/docs/api.md#bottabcompletestr-cb-assumecommand-sendblockinsight) | very easy |
+| ☑️ | tab_complete | [bot.tabComplete](https://github.com/PrismarineJS/mineflayer/blob/master/docs/api.md#bottabcompletestr-cb-assumecommand-sendblockinsight) | very easy |
 | ⬜️ | [face_player](https://wiki.vg/Protocol#Face_Player) | run /tp with the facing option set to true | hard |
 | ⬜️ | nbt_query_response | open a chest | medium |
 | ⬜️ | chat | bot.chat | very easy |
