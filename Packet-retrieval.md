@@ -12,7 +12,7 @@
 | ☑️ | tab_complete | [bot.tabComplete](https://github.com/PrismarineJS/mineflayer/blob/master/docs/api.md#bottabcompletestr-cb-assumecommand-sendblockinsight) | very easy |
 | ⬜️ | [face_player](https://wiki.vg/Protocol#Face_Player) | run /tp with the facing option set to true | hard |
 | ⬜️ | nbt_query_response | open a chest | medium |
-| ⬜️ | chat | bot.chat | very easy |
+| ☑️ | chat | bot.chat | very easy |
 | ⬜️ | transaction | take something from a chest | medium |
 | ⬜️ | close_window | close a chest | medium |
 | ⬜️ | open_window | open a chest | easy |
