@@ -35,7 +35,7 @@
 | ⬜️ | [combat_event](https://wiki.vg/Protocol#Combat_Event) | not really possible anymore | impossible |
 | ⬜️ | remove_entity_effect | give a potion for 1s and wait for it to expire | very easy |
 | ⬜️ | resource_pack_send | force server to send a texture pack | hard |
-| ⬜️ | respawn | kill bot | very easy |
+| ☑️ | respawn | kill bot | very easy |
 | ⬜️ | camera | click an entity from spectator mode | hard |
 | ⬜️ | [update_view_distance](https://wiki.vg/Protocol#Update_View_Distance) | not sent | impossible |
 | ⬜️ | scoreboard_display_objective | make scoreboard show | medium |
