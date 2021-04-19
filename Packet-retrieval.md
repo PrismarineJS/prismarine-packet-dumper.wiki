@@ -22,7 +22,7 @@
 | ⬜️ | kick_disconnect | kick bot | very easy |
 | ⬜️ | explosion | set off tnt | easy |
 | ⬜️ | unload_chunk | walk out of a chunk's render distance | medium |
-| ⬜️ | game_state_change | start raining | very easy |
+| ☑️ | game_state_change | start raining | very easy |
 | ⬜️ | open_horse_window | open horse inventory | hard |
 | ⬜️ | world_particles | make a nether portal | easy |
 | ⬜️ | map | use a map | easy |
