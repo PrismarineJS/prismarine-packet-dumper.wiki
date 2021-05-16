@@ -17,7 +17,7 @@
 | ⬜️ | close_window | close a chest | medium |
 | ⬜️ | open_window | open a chest | easy |
 | ⬜️ | craft_progress_bar | use a furnace | medium |
-| ⬜️ | set_cooldown | throw an enderpearl | medium |
+| ☑️ | set_cooldown | throw an enderpearl | medium |
 | ⬜️ | named_sound_effect | walk / run | easy |
 | ⬜️ | kick_disconnect | kick bot | very easy |
 | ⬜️ | explosion | set off tnt | easy |
