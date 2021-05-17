@@ -25,7 +25,7 @@
 | ☑️ | game_state_change | start raining | very easy |
 | ⬜️ | open_horse_window | open horse inventory | hard |
 | ⬜️ | world_particles | make a nether portal | easy |
-| ⬜️ | map | use a map | easy |
+| ☑️ | map | use a map | easy |
 | ⬜️ | trade_list | use a villager | medium |
 | ⬜️ | entity | spawn a player that doesn't move for a tick | very easy |
 | ⬜️ | vehicle_move | use a boat | hard |
