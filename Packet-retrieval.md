@@ -44,7 +44,7 @@
 | ⬜️ | set_passengers | enter boat | hard |
 | ⬜️ | teams | make a team | hard |
 | ⬜️ | scoreboard_score | update scoreboard score | medium |
-| ⬜️ | [title](https://wiki.vg/Protocol#Title) | make a message above hotbar or display in middle of screen | hard |
+| ☑️ | [title](https://wiki.vg/Protocol#Title) | make a message above hotbar or display in middle of screen | hard |
 | ⬜️ | entity_sound_effect | take drowning damage | easy |
 | ⬜️ | stop_sound | stop rain | very easy |
 | ⬜️ | playerlist_header | never sent by vanilla server | impossible |
