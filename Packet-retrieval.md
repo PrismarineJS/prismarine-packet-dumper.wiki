@@ -38,12 +38,12 @@
 | ☑️ | respawn | kill bot | very easy |
 | ⬜️ | camera | click an entity from spectator mode | hard |
 | ⬜️ | [update_view_distance](https://wiki.vg/Protocol#Update_View_Distance) | not sent | impossible |
-| ⬜️ | scoreboard_display_objective | make scoreboard show | medium |
+| ☑️ | scoreboard_display_objective | make scoreboard show | medium |
 | ⬜️ | attach_entity | leash a horse to another horse | hard |
-| ⬜️ | scoreboard_objective | add another scoreboard objective | medium |
+| ☑️ | scoreboard_objective | add another scoreboard objective | medium |
 | ⬜️ | set_passengers | enter boat | hard |
 | ⬜️ | teams | make a team | hard |
-| ⬜️ | scoreboard_score | update scoreboard score | medium |
+| ☑️ | scoreboard_score | update scoreboard score | medium |
 | ☑️ | [title](https://wiki.vg/Protocol#Title) | make a message above hotbar or display in middle of screen | hard |
 | ⬜️ | entity_sound_effect | take drowning damage | easy |
 | ⬜️ | stop_sound | stop rain | very easy |
