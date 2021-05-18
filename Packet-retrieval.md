@@ -33,7 +33,7 @@
 | ⬜️ | open_sign_entity | place a sign | easy |
 | ⬜️ | craft_recipe_response | according to [this](https://wiki.vg/Protocol#Craft_Recipe_Request), click in crafting book | hard |
 | ⬜️ | [combat_event](https://wiki.vg/Protocol#Combat_Event) | not really possible anymore | impossible |
-| ⬜️ | remove_entity_effect | give a potion for 1s and wait for it to expire | very easy |
+| ☑️ | remove_entity_effect | give a potion for 1s and wait for it to expire | very easy |
 | ⬜️ | resource_pack_send | force server to send a texture pack | hard |
 | ☑️ | respawn | kill bot | very easy |
 | ⬜️ | camera | click an entity from spectator mode | hard |
@@ -49,6 +49,6 @@
 | ⬜️ | stop_sound | stop rain | very easy |
 | ⬜️ | playerlist_header | never sent by vanilla server | impossible |
 | ⬜️ | collect | pickup an item or xp orb on ground (break chest with items in it, and let items fall) | medium |
-| ⬜️ | entity_effect | drink a potion / set effect with command | very easy |
+| ☑️ | entity_effect | drink a potion / set effect with command | very easy |
 | ⬜️ | select_advancement_tab | ? | hard |
 | ⬜️ | acknowledge_player_digging | bot.dig | easy |
